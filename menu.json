@@ -72,78 +72,78 @@
         }
       }
     },
-    "2026-11-24": {
+    "2026-12-01": {
       "hari": "Selasa",
        "isiOmpreng": [
         "Nasi Putih",
-        "Daging Sapi Krengsengan",
-        "Tempe Goreng",
-        "Tumis Wortel dan Baby Corn",
-        "Buah Jeruk Baby"
+        "Telur Ceplok Saus Padang",
+        "Tempe Mendoan",
+        "Tumis Labu Siam dan Wortel",
+        "Anggur Merah"
       ],
-      "penerimaManfaat": 3005,
+      "penerimaManfaat": 3198,
       "porsi": {
         "kecil": {
           "gizi": [
             {
               "label": "Energi",
-              "value": "464,5 kkal"
+              "value": "498,4 kkal"
             },
             {
               "label": "Protein",
-              "value": "19,0 g"
+              "value": "19,2 g"
             },
             {
               "label": "Lemak",
-              "value": "13,4 g"
+              "value": "16,3 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "68,2 g"
+              "value": "68,0 g"
             },
             {
               "label": "Serat",
-              "value": "1,9 g"
+              "value": "2,4 g"
             }
           ],
           "peringatan": [
             "<strong>Baik Dikonsumsi Sebelum Jam 10.00 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-11-24-kecil.jpeg"
+          "foto": "image/menu-2026-12-01-kecil.jpeg"
         },
         "besar": {
           "gizi": [
             {
               "label": "Energi",
-              "value": "646,1 kkal"
+              "value": "615,8 kkal"
             },
             {
               "label": "Protein",
-              "value": "25,9 g"
+              "value": "21,9 g"
             },
             {
               "label": "Lemak",
-              "value": "18,8 g"
+              "value": "18,0 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "94,6 g"
+              "value": "90,4 g"
             },
             {
               "label": "Serat",
-              "value": "2,3 g"
+              "value": "2,9 g"
             }
           ],
           "peringatan": [
             "<strong>Baik Dikonsumsi Sebelum Jam 12.30 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-11-24-besar.jpeg"
+          "foto": "image/menu-2026-12-01-besar.jpeg"
         }
       }
     },
-    "2026-11-25": {
+    "2026-12-02": {
       "hari": "Rabu",
       "isiOmpreng": [
         "Nasi Putih",
@@ -182,7 +182,7 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 10.00 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-11-25-kecil.jpeg"
+          "foto": "image/menu-2026-12-02-kecil.jpeg"
         },
         "besar": {
           "gizi": [
@@ -211,11 +211,11 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 12.30 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-11-25-besar.jpeg"
+          "foto": "image/menu-2026-12-02-besar.jpeg"
         }
       }
     },
-    "2026-11-26": {
+    "2026-12-03": {
       "hari": "Kamis",
       "isiOmpreng": [
         "Nasi Putih",
@@ -253,7 +253,7 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 10.00 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-11-26-kecil.jpeg"
+          "foto": "image/menu-2026-12-03-kecil.jpeg"
         },
         "besar": {
           "gizi": [
@@ -282,11 +282,11 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 12.30 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-11-26-besar.jpeg"
+          "foto": "image/menu-2026-12-03-besar.jpeg"
         }
       }
     },
-    "2026-11-27": {
+    "2026-12-04": {
       "hari": "Jumat",
       "isiOmpreng": [
         "Roti Tawar",
@@ -324,7 +324,7 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 10.00 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-11-27-kecil.jpeg"
+          "foto": "image/menu-2026-12-04-kecil.jpeg"
         },
         "besar": {
           "gizi": [
@@ -353,7 +353,7 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 12.30 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-11-27-besar.jpeg"
+          "foto": "image/menu-2026-12-04-besar.jpeg"
         }
       }
     }
