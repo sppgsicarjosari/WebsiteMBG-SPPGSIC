@@ -147,35 +147,34 @@
       "hari": "Rabu",
       "isiOmpreng": [
         "Nasi Putih",
-        "Ayam Bumbu Hitam",
-        "Tahu Goreng",
-        "Timun dan Selada",
-        "Sambal Hijau",
-        "Buah Semangka"
+        "Tongseng Ayam dan Kol",
+        "Tahu Crispy",
+        "Buah Semangka",
+        "Kerupuk Udang"
       ],
-      "penerimaManfaat": 3005,
+      "penerimaManfaat": 3198,
       "porsi": {
         "kecil": {
           "gizi": [
             {
               "label": "Energi",
-              "value": "476,6 kkal"
+              "value": "528,5 kkal"
             },
             {
               "label": "Protein",
-              "value": "14,8 g"
+              "value": "17,1 g"
             },
             {
               "label": "Lemak",
-              "value": "20,4 g"
+              "value": "17,3 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "58,2 g"
+              "value": "74,2 g"
             },
             {
               "label": "Serat",
-              "value": "0,9 g"
+              "value": "1,7 g"
             }
           ],
           "peringatan": [
@@ -188,23 +187,23 @@
           "gizi": [
             {
               "label": "Energi",
-              "value": "662,5 kkal"
+              "value": "740,0 kkal"
             },
             {
               "label": "Protein",
-              "value": "21,0 g"
+              "value": "25,8 g"
             },
             {
               "label": "Lemak",
-              "value": "28,9 g"
+              "value": "25,5 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "78,8 g"
+              "value": "99,2 g"
             },
             {
               "label": "Serat",
-              "value": "1,1 g"
+              "value": "2,2 g"
             }
           ],
           "peringatan": [
