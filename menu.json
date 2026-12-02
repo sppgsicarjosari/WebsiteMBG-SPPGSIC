@@ -217,35 +217,35 @@
     "2026-12-03": {
       "hari": "Kamis",
       "isiOmpreng": [
-        "Nasi Putih",
-        "Telur Ceplok Lada Hitam",
-        "Tempe Crispy",
-        "Tumis Buncis Bawang Putih",
-        "Buah Kelengkeng"
+        "Nasi Daun Jeruk",
+        "Dimsum Keju",
+        "Edamame",
+        "Tumis Buncis dan Baby Corn",
+        "Buah Jeruk Siem"
       ],
-      "penerimaManfaat": 3005,
+      "penerimaManfaat": 2399,
       "porsi": {
         "kecil": {
           "gizi": [
             {
               "label": "Energi",
-              "value": "534,4 kkal"
+              "value": "501,9 kkal"
             },
             {
               "label": "Protein",
-              "value": "20,0 g"
+              "value": "15,0 g"
             },
             {
               "label": "Lemak",
-              "value": "16,9 g"
+              "value": "15,9 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "75,6 g"
+              "value": "81,5 g"
             },
             {
               "label": "Serat",
-              "value": "2,4 g"
+              "value": "2,1 g"
             }
           ],
           "peringatan": [
@@ -258,23 +258,23 @@
           "gizi": [
             {
               "label": "Energi",
-              "value": "686,4 kkal"
+              "value": "727,9 kkal"
             },
             {
               "label": "Protein",
-              "value": "24,6 g"
+              "value": "22,4 g"
             },
             {
               "label": "Lemak",
-              "value": "20,0 g"
+              "value": "24,3 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "101,9 g"
+              "value": "113,0 g"
             },
             {
               "label": "Serat",
-              "value": "2,8 g"
+              "value": "2,5 g"
             }
           ],
           "peringatan": [
