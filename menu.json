@@ -1,16 +1,16 @@
 {
   "dapur": "SPPG Kota Malang Blimbing Arjosari",
   "menu": {
-    "2026-11-30": {
+    "2026-12-07": {
       "hari": "Senin",
        "isiOmpreng": [
         "Nasi Putih",
-        "Ayam Bakar",
-        "Perkedel Tahu",
-        "Tumis Jagung Pipil dan Kacang Panjang",
-        "Buah Pisang Cavendish"
+        "Ayam Goreng Saus Tiram",
+        "Tempe Tumis Bumbu Merah",
+        "Tumis Kol dan Sawi",
+        "Buah Anggur Merah "
       ],
-      "penerimaManfaat": 3198,
+      "penerimaManfaat": 1599,
       "porsi": {
         "kecil": {
           "gizi": [
@@ -39,7 +39,7 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 10.00 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-11-30-kecil.jpeg"
+          "foto": "image/menu-2026-12-07-kecil.jpeg"
         },
         "besar": {
           "gizi": [
@@ -68,20 +68,21 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 12.30 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-11-30-besar.jpeg"
+          "foto": "image/menu-2026-12-07-besar.jpeg"
         }
       }
     },
-    "2026-12-01": {
+    "2026-12-08": {
       "hari": "Selasa",
        "isiOmpreng": [
         "Nasi Putih",
-        "Telur Ceplok Saus Padang",
-        "Tempe Mendoan",
-        "Tumis Labu Siam dan Wortel",
-        "Anggur Merah"
+        "Telur Bumbu Usik",
+        "Tahu Sutra",
+        "Tumis Wortel dan Kembang Kol",
+        "Buah Kelengkeng",
+        "Susu UHT"
       ],
-      "penerimaManfaat": 3198,
+      "penerimaManfaat": 1255,
       "porsi": {
         "kecil": {
           "gizi": [
@@ -110,7 +111,7 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 10.00 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-12-01-kecil.jpeg"
+          "foto": "image/menu-2026-12-08-kecil.jpeg"
         },
         "besar": {
           "gizi": [
@@ -139,20 +140,20 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 12.30 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-12-01-besar.jpeg"
+          "foto": "image/menu-2026-12-08-besar.jpeg"
         }
       }
     },
-    "2026-12-02": {
+    "2026-12-09": {
       "hari": "Rabu",
       "isiOmpreng": [
         "Nasi Putih",
-        "Tongseng Ayam dan Kol",
-        "Tahu Crispy",
-        "Buah Semangka",
-        "Kerupuk Udang"
+        "Ayam Teriyaki",
+        "Tempe Goreng Ketumbar",
+        "Tumis polong dan Jagung",
+        "Buah Salak"
       ],
-      "penerimaManfaat": 3198,
+      "penerimaManfaat": 1255,
       "porsi": {
         "kecil": {
           "gizi": [
@@ -181,7 +182,7 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 10.00 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-12-02-kecil.jpeg"
+          "foto": "image/menu-2026-12-09-kecil.jpeg"
         },
         "besar": {
           "gizi": [
@@ -210,20 +211,20 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 12.30 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-12-02-besar.jpeg"
+          "foto": "image/menu-2026-12-09-besar.jpeg"
         }
       }
     },
-    "2026-12-03": {
+    "2026-12-10": {
       "hari": "Kamis",
       "isiOmpreng": [
-        "Nasi Daun Jeruk",
-        "Dimsum Keju",
-        "Edamame",
-        "Tumis Buncis dan Baby Corn",
-        "Buah Jeruk Siem"
+        "Nasi Putih",
+        "Ikan Lele Mangut",
+        "Tahu Goreng",
+        "Tumis Labu Siam",
+        "Buah Mangga"
       ],
-      "penerimaManfaat": 2399,
+      "penerimaManfaat": 1599,
       "porsi": {
         "kecil": {
           "gizi": [
@@ -252,7 +253,7 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 10.00 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-12-03-kecil.jpeg"
+          "foto": "image/menu-2026-12-10-kecil.jpeg"
         },
         "besar": {
           "gizi": [
@@ -281,21 +282,21 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 12.30 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-12-03-besar.jpeg"
+          "foto": "image/menu-2026-12-10-besar.jpeg"
         }
       }
     },
-    "2026-12-04": {
+    "2026-12-11": {
       "hari": "Jumat",
       "isiOmpreng": [
-        "Roti Tawar",
-        "Chicken Katsu",
-        "Tahu Isi",
-        "Timun dan Tomat",
-        "Susu UHT",
-        "Buah Kelengkeng"
+        "Roti Bun",
+        "Ayam Karaage",
+        "Tahu Fantasi",
+        "Selada dan Timun",
+        "Pisang Cavendish",
+        "Saus Thousand Island"
       ],
-      "penerimaManfaat": 2389,
+      "penerimaManfaat": 1589,
       "porsi": {
         "kecil": {
           "gizi": [
@@ -324,7 +325,7 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 10.00 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-12-04-kecil.jpeg"
+          "foto": "image/menu-2026-12-11-kecil.jpeg"
         },
         "besar": {
           "gizi": [
@@ -353,7 +354,7 @@
             "<strong>Baik Dikonsumsi Sebelum Jam 12.30 WIB</strong>",
             "Harap dikonsumsi segera setelah diterima."
           ],
-          "foto": "image/menu-2026-12-04-besar.jpeg"
+          "foto": "image/menu-2026-12-11-besar.jpeg"
         }
       }
     }
