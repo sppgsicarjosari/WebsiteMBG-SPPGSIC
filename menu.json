@@ -289,34 +289,35 @@
       "hari": "Jumat",
       "isiOmpreng": [
         "Roti Tawar",
-        "Dimsum Mentai + Wortel",
-        "Edamame",
-        "Bakwan Jagung",
-        "Buah Anggur"
+        "Chicken Katsu",
+        "Tahu Isi",
+        "Timun dan Tomat",
+        "Susu UHT",
+        "Buah Kelengkeng"
       ],
-      "penerimaManfaat": 2993,
+      "penerimaManfaat": 2389,
       "porsi": {
         "kecil": {
           "gizi": [
             {
               "label": "Energi",
-              "value": "416,9 kkal"
+              "value": "592,8 kkal"
             },
             {
               "label": "Protein",
-              "value": "16,2 g"
+              "value": "25,1 g"
             },
             {
               "label": "Lemak",
-              "value": "16,8 g"
+              "value": "25,4 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "50,1 g"
+              "value": "66,7 g"
             },
             {
               "label": "Serat",
-              "value": "7,1 g"
+              "value": "7,0 g"
             }
           ],
           "peringatan": [
@@ -329,23 +330,23 @@
           "gizi": [
             {
               "label": "Energi",
-              "value": "538,0 kkal"
+              "value": "546,7 kkal"
             },
             {
               "label": "Protein",
-              "value": "20,9 g"
+              "value": "22,6 g"
             },
             {
               "label": "Lemak",
-              "value": "23,8 g"
+              "value": "22,9 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "61,0 g"
+              "value": "63,4 g"
             },
             {
               "label": "Serat",
-              "value": "7,5 g"
+              "value": "7,0 g"
             }
           ],
           "peringatan": [
