@@ -16,23 +16,23 @@
           "gizi": [
             {
               "label": "Energi",
-              "value": "555,1 kkal"
+              "value": "482,0 kkal"
             },
             {
               "label": "Protein",
-              "value": "17,3 g"
+              "value": "18,1 g"
             },
             {
               "label": "Lemak",
-              "value": "19,7 g"
+              "value": "18,7 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "77,3 g"
+              "value": "59,9 g"
             },
             {
               "label": "Serat",
-              "value": "2,2 g"
+              "value": "2,5 g"
             }
           ],
           "peringatan": [
@@ -45,23 +45,23 @@
           "gizi": [
             {
               "label": "Energi",
-              "value": "721,1 kkal"
+              "value": "672,2 kkal"
             },
             {
               "label": "Protein",
-              "value": "22,7 g"
+              "value": "25,4 g"
             },
             {
               "label": "Lemak",
-              "value": "25,8 g"
+              "value": "26,6 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "99,8 g"
+              "value": "82,1 g"
             },
             {
               "label": "Serat",
-              "value": "2,5 g"
+              "value": "3,1 g"
             }
           ],
           "peringatan": [
