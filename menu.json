@@ -147,11 +147,12 @@
     "2026-12-16": {
       "hari": "Rabu",
       "isiOmpreng": [
-        "Nasi Putih",
-        "Ayam Kecap",
-        "Tahu Sutra",
-        "Tumis Baby Corn dan Wortel",
-        "Buah Jeruk Siem"
+        "Roti Hotdog",
+        "Chicken Cheese Roll",
+        "Tahu Crispy",
+        "Jagung Pipil",
+        "Buah Melon",
+        "Saus Fiber Creme"
       ],
       "penerimaManfaat": 1151,
       "porsi": {
@@ -218,35 +219,31 @@
     "2026-12-17": {
       "hari": "Kamis",
       "isiOmpreng": [
-        "Nasi Putih",
-        "Ikan Kakap Crispy",
-        "Tempe Tumis Kecap",
-        "Tumis Kacang Panjang",
-        "Anggur Merah"
+        "LIBUR OPERASIONAL"
       ],
-      "penerimaManfaat": 1599,
+      "penerimaManfaat": 0,
       "porsi": {
         "kecil": {
           "gizi": [
             {
               "label": "Energi",
-              "value": "509,0 kkal"
+              "value": "0,0 kkal"
             },
             {
               "label": "Protein",
-              "value": "17,9 g"
+              "value": "0,0 g"
             },
             {
               "label": "Lemak",
-              "value": "17,6 g"
+              "value": "0,0 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "68,0 g"
+              "value": "0,0 g"
             },
             {
               "label": "Serat",
-              "value": "4,2 g"
+              "value": "0,0 g"
             }
           ],
           "peringatan": [
@@ -259,23 +256,23 @@
           "gizi": [
             {
               "label": "Energi",
-              "value": "675,8 kkal"
+              "value": "0,0 kkal"
             },
             {
               "label": "Protein",
-              "value": "23,4 g"
+              "value": "0,0 g"
             },
             {
               "label": "Lemak",
-              "value": "23,4 g"
+              "value": "0,0 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "91,4 g"
+              "value": "0,0 g"
             },
             {
               "label": "Serat",
-              "value": "5,1 g"
+              "value": "0,0 g"
             }
           ],
           "peringatan": [
@@ -289,36 +286,31 @@
     "2026-12-18": {
       "hari": "Jumat",
       "isiOmpreng": [
-        "Roti Hotdog",
-        "Chicken Cheese Roll",
-        "Tahu Crispy",
-        "Jagung Pipil",
-        "Apel Fuji",
-        "Fiber Creme"
+        "LIBUR OPERASIONAL"
       ],
-      "penerimaManfaat": 1294,
+      "penerimaManfaat": 0,
       "porsi": {
         "kecil": {
           "gizi": [
             {
               "label": "Energi",
-              "value": "497,9 kkal"
+              "value": "0,0 kkal"
             },
             {
               "label": "Protein",
-              "value": "17,8 g"
+              "value": "0,0 g"
             },
             {
               "label": "Lemak",
-              "value": "19,6 g"
+              "value": "0,0 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "62,7 g"
+              "value": "0,0 g"
             },
             {
               "label": "Serat",
-              "value": "2,3 g"
+              "value": "0,0 g"
             }
           ],
           "peringatan": [
@@ -331,23 +323,23 @@
           "gizi": [
             {
               "label": "Energi",
-              "value": "654,4 kkal"
+              "value": "0,0 kkal"
             },
             {
               "label": "Protein",
-              "value": "24,5 g"
+              "value": "0,0 g"
             },
             {
               "label": "Lemak",
-              "value": "27,4 g"
+              "value": "0,0 g"
             },
             {
               "label": "Karbohidrat",
-              "value": "77,7 g"
+              "value": "0,0 g"
             },
             {
               "label": "Serat",
-              "value": "2,5 g"
+              "value": "0,0 g"
             }
           ],
           "peringatan": [
