@@ -219,9 +219,13 @@
     "2026-12-17": {
       "hari": "Kamis",
       "isiOmpreng": [
-        "LIBUR OPERASIONAL"
+        "Nasi Putih",
+        "Ikan Lele Crispy",
+        "Tempe Tumis Kecap",
+        "Tumis Kacang Panjang",
+        "Buah Melon"
       ],
-      "penerimaManfaat": 0,
+      "penerimaManfaat": 1495,
       "porsi": {
         "kecil": {
           "gizi": [
